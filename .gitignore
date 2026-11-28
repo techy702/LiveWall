@@ -1,0 +1,6 @@
+*.app
+*.tgz
+*.mp4
+!revtech-r-hold.mp4
+livewall3/
+.DS_Store
