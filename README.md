@@ -32,6 +32,6 @@ The RevTech logo and the bundled `revtech-r-hold.mp4` are not covered by the MIT
 If you find this project useful and would like to support its continued development, any contribution is greatly appreciated. Contributions help cover hardware, computing costs, development tools and future updates.
 
 - Buy Me a Coffee: https://buymeacoffee.com/revtechdynamics
-- PayPal: https://paypal.me/techy702
+- PayPal: https://paypal.me/revtechdynamicsllc
 
 Contributions are completely optional. Reporting bugs, suggesting features or starring the repository are just as appreciated.
